@@ -10,10 +10,10 @@
 
 ## Installation Instructions  
 1. #### Install Python 3.6 
+Linux
 ```
 $ brew install python3 
 ```
-> Linux: '''$ brew install python3''' <br/>
 > Windows: https://www.python.org/downloads/
 2. #### Install Flask
 > Linux/Windows: '''pip3 install flask '''
