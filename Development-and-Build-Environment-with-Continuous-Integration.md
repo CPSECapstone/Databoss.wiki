@@ -13,7 +13,7 @@ Build Status: &nbsp; ![](https://travis-ci.org/CPSECapstone/Databoss.svg?branch=
 
 ## Installation Instructions  
 1. #### Install Python 3.6 
-> Linux: $ brew install python3 <br />
+> Linux: $ brew install python3 <br/>
 > Windows: https://www.python.org/downloads/
 2. #### Install Flask
 > Linux/Windows: pip3 install flask 
@@ -23,12 +23,12 @@ Build Status: &nbsp; ![](https://travis-ci.org/CPSECapstone/Databoss.svg?branch=
 > File -> Settings -> Project -> Project Interpreter
 5. #### Install SQL Alchemy 
 > Linux/Windows: $ pip3 install flask-sqlalchemy
-6. #### Clone our repository
-> $ git clone https://github.com/CPSECapstone/Databoss.git
-7. #### AWS SDK for Python 
+6. #### AWS SDK for Python 
 > Linux/Windows: $ pip3 install boto3
-8. #### Install PyTest
+7. #### Install PyTest
 > Linux/Windows: $ pip3 install pytest
+8. #### Clone our repository
+> $ git clone https://github.com/CPSECapstone/Databoss.git
 
 ## Alternatives
 To install the Python Flask package through PyCharm Community Edition, see instructions below: 
@@ -39,9 +39,11 @@ To install the Python Flask package through PyCharm Community Edition, see instr
 5. Click on "Install Package" in the bottom left corner
 6. Click "OK"
 
+## Running the application 
+Please make sure all of the dependencies are installed and refer to the installation instructions above before continuing. <br/>
+The following command will run the application and if successful, will start the web application on http://127.0.0.1:5000/. 
+> python app.py
+
 ## Continuous Integration: Travis CI 
 To view more information about the build status of the Databoss application, visit: 
 https://travis-ci.org/CPSECapstone/Databoss
-
-
-
