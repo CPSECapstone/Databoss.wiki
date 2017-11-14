@@ -10,7 +10,7 @@
 
 ## Installation Instructions  
 1. #### Install Python 3.6 
-> Linux
+Linux
 ```
 $ brew install python3 
 ```
@@ -46,7 +46,7 @@ To install the Python Flask package through PyCharm Community Edition, see instr
 ## Running the application 
 Please make sure all of the dependencies are installed and refer to the installation instructions above before continuing. <br/>
 The following command will run the application and if successful, will start the web application on http://127.0.0.1:5000/. 
-> python app.py
+> python3 app.py
 
 ## Continuous Integration: Travis CI 
 To view more information about the build status of the Databoss application, visit: 
