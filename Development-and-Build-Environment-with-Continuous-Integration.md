@@ -10,27 +10,20 @@
 
 ## Installation Instructions  
 1. #### Install Python 3.6 
-Linux
-```
-$ brew install python3 
-```
+> Linux: ``` $ brew install python3 ```
 > Windows: https://www.python.org/downloads/
 2. #### Install Flask
-> Linux/Windows: 
-```pip3 install flask ```
+> Linux/Windows: ```$ pip3 install flask ```
 3. #### Install PyCharm Community Edition 
 > https://www.jetbrains.com/pycharm/download/#section=windows
 4. #### Set PyCharm Interpreter to 3.6
 > File -> Settings -> Project -> Project Interpreter
 5. #### Install SQL Alchemy 
-> Linux/Windows: 
-```$ pip3 install flask-sqlalchemy```
+> Linux/Windows: ```$ pip3 install flask-sqlalchemy```
 6. #### AWS SDK for Python 
-> Linux/Windows:
-```$ pip3 install boto3```
+> Linux/Windows: ```$ pip3 install boto3```
 7. #### Install PyTest
-> Linux/Windows: 
-```$ pip3 install pytest```
+> Linux/Windows:  ```$ pip3 install pytest```
 8. #### Clone our repository
 > $ git clone https://github.com/CPSECapstone/Databoss.git
 
