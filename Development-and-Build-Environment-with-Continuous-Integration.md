@@ -10,7 +10,7 @@
 
 ## Installation Instructions  
 1. #### Install Python 3.6 
-Linux
+> Linux
 ```
 $ brew install python3 
 ```
