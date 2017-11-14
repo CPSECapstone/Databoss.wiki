@@ -1,5 +1,4 @@
-# Team Databoss 
-Build Status: &nbsp; ![](https://travis-ci.org/CPSECapstone/Databoss.svg?branch=master)
+# Team Databoss  &nbsp;&nbsp; ![](https://travis-ci.org/CPSECapstone/Databoss.svg?branch=master)
 ## Technologies:
 
 > * Git
