@@ -4,7 +4,7 @@
 > * Git
 > * Python Flask (version 3.6)
 > * Travis CI
-> * IntelliJ- PyCharm
+> * IntelliJ- PyCharm Community Edition 
 > * AngularJS
 > * SQL Alchemy 
 
@@ -32,7 +32,7 @@ $ brew install python3
 
 ## Alternatives
 To install the Python Flask package through PyCharm Community Edition, see instructions below: 
-1. PyCharm -> Preferences
+1. PyCharm Community Edition -> Preferences
 2. Project Databoss-> Project interpreter
 3. Click "+" button on bottom left corner of main popup display
 4. At the top of the popup, search for "Flask" 
