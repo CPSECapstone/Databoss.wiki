@@ -24,7 +24,9 @@
 > Linux/Windows: ```$ pip3 install boto3```
 7. #### Install PyTest
 > Linux/Windows:  ```$ pip3 install pytest```
-8. #### Clone our repository
+8. #### Install PyMySQL
+> Linux/Windows:  ```$ pip3 install pymysql```
+9. #### Clone our repository
 > $ git clone https://github.com/CPSECapstone/Databoss.git
 
 ## Alternatives
