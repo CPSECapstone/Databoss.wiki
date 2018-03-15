@@ -24,21 +24,21 @@
 * Run 'sudo su' (this changes your user to root)
 *  yum install git
 *  sudo yum -y install python34 python34-pip (since ec2 doesn’t have python 3.6 run this package)
-    1. ### Create Virtual Environment in EC2 Instance
-    # Run command 'pwd'
-    # mkdir venv (this is the folder in which your virtual environment will be stored)
-    > cd venv
-    > check pwd again
-    > virtualenv -p /usr/bin/python3.4 python34
-        >> to know if its successful this should be the output:
+    1. ###### Create Virtual Environment in EC2 Instance
+    * Run command 'pwd'
+    * mkdir venv (this is the folder in which your virtual environment will be stored)
+    * cd venv
+    * check pwd again
+    * virtualenv -p /usr/bin/python3.4 python34
+        * to know if its successful this should be the output:
 		* ‘Running virtualenv with interpreter /usr/bin/python3.4
 		*  Using base prefix '/usr'
 		* New python executable in python34/bin/python3.4
 		* Also creating executable in python34/bin/python
 		* Installing setuptools, pip...done.’
-        6. source <pwd path>/venv/python34/bin/activate <— this activates the virtual environment
-        7. Now pip3 install boto3
-        8. Now install all the packages we have installed for our app 
+        * source <pwd path>/venv/python34/bin/activate <— this activates the virtual environment
+        * Now pip3 install boto3
+        * Now install all the packages we have installed for our app 
             *  pip3 install flask
             *  pip3 install pymysql
             *  pip3 install botocore
