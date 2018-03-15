@@ -31,7 +31,7 @@
               * check pwd again
               * virtualenv -p /usr/bin/python3.4 python34
               * to know if its successful this should be the output:
-		   * ‘Running virtualenv with interpreter /usr/bin/python3.4
+		       ** ‘Running virtualenv with interpreter /usr/bin/python3.4
 		   *  Using base prefix '/usr'
 		   * New python executable in python34/bin/python3.4
 		   * Also creating executable in python34/bin/python
