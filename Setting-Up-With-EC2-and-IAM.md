@@ -25,8 +25,8 @@
 *  yum install git
 *  sudo yum -y install python34 python34-pip (since ec2 doesn’t have python 3.6 run this package)
     1. ###### Create Virtual Environment in EC2 Instance
-    * Run command 'pwd'
-    * mkdir venv (this is the folder in which your virtual environment will be stored)
+              * Run command 'pwd'
+              * mkdir venv (this is the folder in which your virtual environment will be stored)
     * cd venv
     * check pwd again
     * virtualenv -p /usr/bin/python3.4 python34
