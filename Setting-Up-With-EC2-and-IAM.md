@@ -1,16 +1,6 @@
 # Team Databoss  &nbsp;&nbsp; ![](https://travis-ci.org/CPSECapstone/Databoss.svg?branch=master)
 ## Technologies:
 
-
-7. 
-
-9. 
-10. 
-    1.
-    4. 
-        1. 
-        9. now git clone the Databoss project
-            1. *** changes that need to be made in project if we haven’t done it yet, by making these changes we can’t test it on our local machine ***
                 1. no mention of access key or secret key in any of the files
                 2. in app.py at the bottom where it says app.run(debug….) => now should read app.run(‘0.0.0.0’)
         10. now run python3 app.py
@@ -62,6 +52,7 @@
             2. pip3 install pymysql
             3. pip3 install botocore
             4. pip3 install pytz
+9. #### Clone Databoss repository
 > $ git clone https://github.com/CPSECapstone/Databoss.git
 
 ## Alternatives
