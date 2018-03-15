@@ -21,9 +21,9 @@
 7. #### Connect to Instance
 > Use this path to SSH into the EC2 instance
 8. #### Setup EC2 Instance to run our application
->  Run 'sudo su' (this changes your user to root)
->  yum install git
->  sudo yum -y install python34 python34-pip (since ec2 doesn’t have python 3.6 run this package)
+* Run 'sudo su' (this changes your user to root)
+*  yum install git
+*  sudo yum -y install python34 python34-pip (since ec2 doesn’t have python 3.6 run this package)
     1. ### Create Virtual Environment in EC2 Instance
     # Run command 'pwd'
     # mkdir venv (this is the folder in which your virtual environment will be stored)
