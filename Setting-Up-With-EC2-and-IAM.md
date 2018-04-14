@@ -18,11 +18,21 @@
         3. Port Range: 5000  
         4. Source: Anywhere  
         5. Add another rule with type: HTTP and source: My IP address  
-6. #### Access Rights to KeyPair to SSH to EC2
+6. #### Create a S3 bucket to store capture and replay files
+7. #### Create a bucket policy
+> http://awspolicygen.s3.amazonaws.com/policygen.html
+   1. Type of Policy: S3 Bucket Policy
+   2. Principal: <IAM Role ARN>
+   3. Actions: GetObject
+   4. Amazon Resource Name (ARN): <S3 Bucket ARN>
+8. #### Add a policy to your S3 bucket
+> Select Bucket -> Permissions -> Bucket Policy
+> Copy the generated policy into the statements and save
+9. #### Access Rights to KeyPair to SSH to EC2
 > chmod 400 <keyPair.pem>
-7. #### Connect to Instance
+10. #### Connect to Instance
 > In your EC2 instance services click on your instance and select connect. Use the "ssh" path under example in the same location as where your keyPair is located.
-8. #### Setup EC2 Instance to run our application
+11. #### Setup EC2 Instance to run our application
 * Run 'sudo su' (this changes your user to root)
 *  yum install git
 *  sudo yum -y install python34 python34-pip (since ec2 doesn’t have python 3.6 run this package)
@@ -47,10 +57,10 @@
                  *  pip3 install pytz
                  *  pip3 install flask_sqlalchemy
 
-9. #### Clone Databoss repository
+12. #### Clone Databoss repository
 > $ git clone https://github.com/CPSECapstone/Databoss.git
-10. #### Run python3 app.py
-11. #### URL: publicDNS:5000
+13. #### Run python3 app.py
+14. #### URL: publicDNS:5000
 
 ## Continuous Integration: Travis CI 
 To view more information about the build status of the Databoss application, visit: 
