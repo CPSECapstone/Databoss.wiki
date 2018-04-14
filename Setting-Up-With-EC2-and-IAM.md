@@ -17,11 +17,11 @@
         2. Type: Custom TCP Rule  
         3. Port Range: 5000  
         4. Source: Anywhere  
-        5. HTTP My IP address  
+        5. Add another rule with type: HTTP and source: My IP address  
 6. #### Access Rights to KeyPair to SSH to EC2
 > chmod 400 <keyPair.pem>
 7. #### Connect to Instance
-> Use this path to SSH into the EC2 instance: ssh -i /path/my-key-pair.pem ec2-user@public_dns_name
+> In your EC2 instance services click on your instance and select connect. Use the "ssh" path under example in the same location as where your keyPair is located.
 8. #### Setup EC2 Instance to run our application
 * Run 'sudo su' (this changes your user to root)
 *  yum install git
