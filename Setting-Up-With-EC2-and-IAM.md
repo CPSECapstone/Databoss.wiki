@@ -13,9 +13,11 @@
 > Find security group under your EC2 instance
     >> click on the Launch Wizard
     >> Set Inbound Rules:
-        1. SSH anywhere
-        2. HTTP My IP address
-        3. Custom TCP port 5000
+        1. Add Rule
+        2. Type: Custom TCP Rule
+        3. Port Range: 5000
+        4. Source: Anywhere
+        5. HTTP My IP address
 6. #### Access Rights to KeyPair to SSH to EC2
 > chmod 400 <keyPair.pem>
 7. #### Connect to Instance
@@ -43,6 +45,7 @@
                  *  pip3 install pymysql
                  *  pip3 install botocore
                  *  pip3 install pytz
+                 *  pip3 install flask_sqlalchemy
 
 9. #### Clone Databoss repository
 > $ git clone https://github.com/CPSECapstone/Databoss.git
