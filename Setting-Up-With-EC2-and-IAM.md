@@ -7,11 +7,11 @@
 3. #### Create an IAM role
 > Attach Administrator Access policy to the IAM Role
 4. #### Select created EC2 instance  
-> Actions -> Instance Settings -> Attach IAM Role
+> Actions -> Instance Settings -> Attach IAM Role  
 > Attach IAM Role that was just created
 5. #### Setup Security Group 
-> Find security group under your EC2 instance
-    >> click on the Launch Wizard
+> Find security group under your EC2 instance  
+    >> click on the Launch Wizard  
     >> Set Inbound Rules:  
         1. Add Rule  
         2. Type: Custom TCP Rule  
@@ -21,12 +21,12 @@
 6. #### Create a S3 bucket to store capture and replay files
 7. #### Create a bucket policy
 > http://awspolicygen.s3.amazonaws.com/policygen.html
-   1. Type of Policy: S3 Bucket Policy
-   2. Principal: <IAM Role ARN>
-   3. Actions: GetObject
-   4. Amazon Resource Name (ARN): <S3 Bucket ARN>
+>> 1. Type of Policy: S3 Bucket Policy  
+>> 2. Principal: <IAM Role ARN>  
+>> 3. Actions: GetObject  
+>> 4. Amazon Resource Name (ARN): <S3 Bucket ARN>
 8. #### Add a policy to your S3 bucket
-> Select Bucket -> Permissions -> Bucket Policy
+> Select Bucket -> Permissions -> Bucket Policy  
 > Copy the generated policy into the statements and save
 9. #### Access Rights to KeyPair to SSH to EC2
 > chmod 400 <keyPair.pem>
