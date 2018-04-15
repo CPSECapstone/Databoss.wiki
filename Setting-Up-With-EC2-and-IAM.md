@@ -2,18 +2,15 @@
 
 ## Setup Instructions  
 1. #### Create EC2 Instance
+* Note: You can also create an EC2 instance with any settings you prefer and skip to step 2, the instructions below are for beta-testers* 
 * Make sure you are on the quick start tab. 
 * Click checkbox on side navigation to view "Free tier only" 
-* Select the first one (Amazon Linux AMI)
-* Click select. 
-* A free tier instance type should be automatically selected for you *Note: free tier only for Capstone testers* 
-* Click next.
-* Use defaults, click next.
-* Use defaults (Add storage option), click next. 
-* Just keep clicking next until you can launch the instance. Here you will be asked to attach an existing key pair or create a new key pair. 
+* Select the first one (Amazon Linux AMI) 
+* A free tier instance type should be automatically selected for you, click next
+* Use all defaults and keep clicking next until you can launch the instance. Here you will be asked to attach an existing key pair or create a new key pair. 
 2. #### Create a key pair
-* click Launch instances 
-* then your instances will launch. 
+* Click Launch instances 
+* Your instances should launch 
 3. #### Create an IAM role
 * Go up to Services > IAM > Roles > Create Role 
 * Choose EC2 for the service that will use this role. 
