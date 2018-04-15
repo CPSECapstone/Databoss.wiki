@@ -2,8 +2,13 @@
 
 ## Setup Instructions  
 1. #### Create EC2 Instance
+> Make sure you are on the quick start tab. 
 > Click checkbox on side navigation to view "Free tier only" 
 > Select the first one (Amazon Linux AMI)
+> Click select. 
+> A free tier instance type should be automatically selected for you
+> Click next.
+
 2. #### Create a key pair
 3. #### Create an IAM role
 > Attach Administrator Access policy to the IAM Role
