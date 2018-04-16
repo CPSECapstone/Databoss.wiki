@@ -15,7 +15,7 @@
 * Go up to Services > IAM > Roles > Create Role 
 * Choose EC2 for the service that will use this role. 
 * Attach Administrator Access policy to the IAM Role, click next. 
-* Enter role name *(what should the role name be?)*
+* Enter role name *Databoss note: (what should the role name be?) maybe provide a sample?*
 4. #### Select created EC2 instance  
 * Navigate back to EC2 page, click on your newly created instance under 'Running Instances'
 * Actions -> Instance Settings -> Attach IAM Role  
@@ -34,9 +34,11 @@
 > http://awspolicygen.s3.amazonaws.com/policygen.html
 * (assuming allow???) 
 >> 1. Type of Policy: S3 Bucket Policy  
->> 2. Principal: [IAM Role ARN]
+>> 2. Principal: [IAM Role ARN] (Under IAM > Roles > Click on role) 
 >> 3. Actions: GetObject  
->> 4. Amazon Resource Name (ARN): <S3 Bucket ARN>
+>> 4. Amazon Resource Name (ARN): [S3 Bucket ARN] (Under S3 > Highlight bucket > Popup should have 'Copy Bucket ARN' option) 
+>> 5. Click Generate Policy 
+>> 6. Copy generated policy to clipboard 
 8. #### Add a policy to your S3 bucket
 > Select Bucket -> Permissions -> Bucket Policy  
 > Copy the generated policy into the statements and save
