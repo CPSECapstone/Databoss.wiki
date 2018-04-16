@@ -63,7 +63,7 @@
 		       ** New python executable in python34/bin/python3.4
 		       ** Also creating executable in python34/bin/python
 		       ** Installing setuptools, pip...done.’
-              * source <pwd path>/venv/python34/bin/activate <— this activates the virtual environment
+              * source <pwd path>/python34/bin/activate <— this activates the virtual environment
               * Now pip3 install boto3
               * Now install all the packages we have installed for our app 
                  *  pip3 install flask
