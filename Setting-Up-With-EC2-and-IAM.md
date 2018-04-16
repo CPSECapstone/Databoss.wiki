@@ -43,6 +43,7 @@
 > Select Bucket -> Permissions -> Bucket Policy  
 > Copy the generated policy into the statements and save
 9. #### Access Rights to KeyPair to SSH to EC2
+* Try to connect to your EC2 and follow instructions!
 > chmod 400 <keyPair.pem>
 10. #### Connect to Instance
 > In your EC2 instance services click on your instance and select connect. Use the "ssh" path under example in the same location as where your keyPair is located.
