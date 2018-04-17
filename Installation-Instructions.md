@@ -49,9 +49,9 @@
 > In your EC2 instance services click on your instance and select connect. Use the "ssh" path under example in the same location as where your keyPair is located.
 11. #### Setup EC2 Instance to run our application
 * Update the /etc/sysconfig/clock file with pacific time zone
-** sudo vim /etc/sysconfig/clock
-** Locate the ZONE entry. Change 'ZONE' to ZONE="America/Los_Angeles"
-** DO NOT change the UTC=true entry to another value
+   ** sudo vim /etc/sysconfig/clock
+   ** Locate the ZONE entry. Change 'ZONE' to ZONE="America/Los_Angeles"
+   ** DO NOT change the UTC=true entry to another value
 * Run sudo ln -sf /usr/share/zoneinfo/America/Los_Angeles /etc/localtime (this creates a link between your local time file and the time zone file)
 * Reboot ec2 ('sudo reboot')
 * Connect to your ec2 instance again by using the "ssh" path under example in the connect button
