@@ -31,7 +31,7 @@
         5. Add another rule with type: HTTP and source: My IP address  
 6. #### Create a S3 bucket to store capture and replay files
 7. #### Create a bucket policy
-> http://awspolicygen.s3.amazonaws.com/policygen.html
+> Visit this link and follow the steps below: http://awspolicygen.s3.amazonaws.com/policygen.html
 * (assuming allow???) 
 >> 1. Type of Policy: S3 Bucket Policy  
 >> 2. Principal: [IAM Role ARN] (Under IAM > Roles > Click on role) 
