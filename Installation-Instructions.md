@@ -53,7 +53,8 @@
    * Locate the ZONE entry. Change 'ZONE' to ZONE="America/Los_Angeles"
    * DO NOT change the UTC=true entry to another value
 * Run sudo ln -sf /usr/share/zoneinfo/America/Los_Angeles /etc/localtime (this creates a link between your local time file and the time zone file)
-* Reboot ec2 ('sudo reboot')
+* Reboot ec2
+   * sudo reboot
 * Connect to your ec2 instance again by using the "ssh" path under example in the connect button
 * Run 'sudo su' (this changes your user to root)
 *  yum install git
