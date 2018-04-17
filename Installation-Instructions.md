@@ -73,7 +73,7 @@
                  *  pip3 install flask_sqlalchemy
 
 12. #### Clone Databoss repository
-> $ git clone https://github.com/CPSECapstone/Databoss.git
+> $ git clone -b production https://github.com/CPSECapstone/Databoss.git
 13. #### Run python3 app.py
 14. #### URL: publicDNS:5000
 
