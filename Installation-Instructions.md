@@ -34,7 +34,7 @@
 > Visit this link and follow the steps below: http://awspolicygen.s3.amazonaws.com/policygen.html
 * (assuming allow???) 
 >> 1. Type of Policy: S3 Bucket Policy  
->> 2. Principal: [IAM Role ARN] (Under IAM > Roles > Click on role) 
+>> 2. Principal: * 
 >> 3. Actions: GetObject  
 >> 4. Amazon Resource Name (ARN): [S3 Bucket ARN]/* (Under S3 > Highlight bucket > Popup should have 'Copy Bucket ARN' option) 
 >> 5. Click Generate Policy 
