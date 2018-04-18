@@ -12,10 +12,20 @@
 * Click Launch instances 
 * Your instances should launch 
 3. #### Create an IAM role
+* Services > IAM > Policies > Create Policy
+   * Service: S3
+   * Actions: click on button 'All S3 actions'
+   * Resources > Specific > Bucket > Add ARN 
+      * type the name of your bucket that you want to send your capture and metric log files too
+   * Review Policy
+   * Give a name to your policy (e.g. myS3_policy)
+   * Create Policy
 * Go up to Services > IAM > Roles > Create Role 
 * Choose EC2 for the service that will use this role. 
-* Attach Administrator Access policy to the IAM Role, click next. 
-* Enter role name *Databoss note: (what should the role name be?) maybe provide a sample?*
+* Attach policy you just created to the IAM Role
+* Also attach 'AmazonRDSFullAccess' policy to IAM Role
+* Click next. 
+* Enter role name (e.g. mycrt-role)
 4. #### Select created EC2 instance  
 * Navigate back to EC2 page, click on your newly created instance under 'Running Instances'
 * Actions -> Instance Settings -> Attach IAM Role  
