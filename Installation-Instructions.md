@@ -32,7 +32,6 @@
 6. #### Create a S3 bucket to store capture and replay files
 7. #### Create a bucket policy
 > Visit this link and follow the steps below: http://awspolicygen.s3.amazonaws.com/policygen.html
-* (assuming allow???) 
 >> 1. Type of Policy: S3 Bucket Policy  
 >> 2. Principal: * 
 >> 3. Actions: GetObject  
@@ -42,12 +41,29 @@
 8. #### Add a policy to your S3 bucket
 > Select Bucket -> Permissions -> Bucket Policy  
 > Copy the generated policy into the statements and save
-9. #### Access Rights to KeyPair to SSH to EC2
+9. Set up your RDS instance
+* Create RDS
+   ** DB engine version recommended: mysql 5.6.39
+   ** Availability zone - any of the US west 1 region ones (REQUIRED)
+   ** Select all the log exports
+* Create a new parameter group (cannot use default):
+   ** General log parameter: should have value 1 and false
+   ** General log file parameter : should be false 
+   ** Log output parameter:  should have TABLE format
+   ** Slow_query_log parameter: should have value 1 (default is 0 or no logging)
+   ** Long_query_time: should have value 2, which will log queries that take longer than 2 seconds to run.
+* Save
+* Add parameter group just created to your RDS instance
+* Security groups for RDS instance:
+   ** Inbound source - Anywhere
+   ** Outbound source - Anywhere
+* Reboot
+10. #### Access Rights to KeyPair to SSH to EC2
 * Try to connect to your EC2 and follow instructions!
 > chmod 400 <keyPair.pem>
-10. #### Connect to Instance
+11. #### Connect to Instance
 > In your EC2 instance services click on your instance and select connect. Use the "ssh" path under example in the same location as where your keyPair is located.
-11. #### Setup EC2 Instance to run our application
+12. #### Setup EC2 Instance to run our application
 * Update the /etc/sysconfig/clock file with pacific time zone
    * sudo vim /etc/sysconfig/clock
    * Locate the ZONE entry. Change 'ZONE' to ZONE="America/Los_Angeles"
@@ -80,10 +96,10 @@
                  *  pip3 install pytz
                  *  pip3 install flask_sqlalchemy
 
-12. #### Clone Databoss repository
+13. #### Clone Databoss repository
 > $ git clone -b production https://github.com/CPSECapstone/Databoss.git
-13. #### Run python3 app.py
-14. #### URL: publicDNS:5000
+14. #### Run python3 app.py
+15. #### URL: publicDNS:5000
 
 ## Continuous Integration: Travis CI 
 To view more information about the build status of the Databoss application, visit: 
