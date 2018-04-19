@@ -5,8 +5,8 @@
 * Note: You can also create an EC2 instance with any settings you prefer and skip to step 2, the instructions below are for beta-testers* 
 * Click "Launch Instance". You will be redirected to the "Quick Start" tab
 * Check "Free tier only" on the navigation tab
-* Select the first one (Amazon Linux AMI) 
-* A free tier instance type should be automatically selected for you, click "Next"
+* Select _Amazon Linux AMI 2017.09.1 (HVM), SSD Volume Type_. A free tier instance type will be automatically selected for you. 
+* Click "Next: Configure Instance Details"
 * Use all defaults and keep clicking next until you can launch the instance. Here you will be asked to attach an existing key pair or create a new key pair. 
 2. #### Create a key pair
 * Click Launch instances 
