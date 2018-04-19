@@ -1,4 +1,4 @@
-
+## Install & Set Up Application on EC2
 First, make sure you have your RDS and EC2 instances set up and running. The Databoss repository should be installed on your EC2 instance. Instructions can be found [here](https://github.com/CPSECapstone/Databoss/wiki/Installation-Instructions).
 
 ## Start Up Instructions
