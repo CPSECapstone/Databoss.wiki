@@ -12,22 +12,18 @@
 
 2. #### Create a key pair
 * Click Launch instances 
+* Will ask you to create a new key pair or choose an existing key pair
+* If creating new key pair:
+   * Give it a name (e.g. databossKey)
+   * REQUIRED: Download key pair
+   * NOTE: Your key pair should be located in the same directory as where you will connect to your EC2 instance in your terminal
 * Your instances should launch 
 3. #### Create an IAM role
-* Services > IAM > Policies > Create Policy
-   * Service: S3
-   * Actions: click on button 'All S3 actions'
-   * Resources > Specific > Bucket > Add ARN 
-      * type the name of your bucket that you want to send your capture and metric log files too
-   * Review Policy
-   * Give a name to your policy (e.g. myS3_policy)
-   * Create Policy
-* Go up to Services > IAM > Roles > Create Role 
-* Choose EC2 for the service that will use this role. 
-* Attach policy you just created to the IAM Role
-* Also attach 'AmazonRDSFullAccess' policy to IAM Role
-* Click next. 
-* Enter role name (e.g. mycrt-role)
+* Go up to Services > IAM > Roles > Create Role
+   * Choose EC2 for the service that will use this role. 
+   * Attach 'AdministratorAccess' policy to IAM Role
+   * Click next. 
+   * Enter role name (e.g. mycrt-role)
 4. #### Select created EC2 instance  
 * Navigate back to EC2 page, click on your newly created instance under 'Running Instances'
 * Actions -> Instance Settings -> Attach IAM Role  
@@ -39,7 +35,8 @@ Find security group under your EC2 instance
   * Type: Custom TCP Rule  
   * Port Range: 5000  
   * Source: Anywhere  
-  * Add another rule with type: HTTP and source: My IP address  
+  * Add another rule with type: HTTP and Source: My IP address  
+  * Add another rule with type: SSH and Source: Custom
 6. #### Create a S3 bucket to store capture and replay files
 7. #### Set up your RDS instance
 * Create RDS
@@ -68,14 +65,6 @@ Try to connect to your EC2 and follow instructions!
 In your EC2 instance services click on your instance and select connect. Use the "ssh" path under example in the same location as where your keyPair is located.
 
 10. #### Setup EC2 Instance to run our application
-* Update the /etc/sysconfig/clock file with pacific time zone
-   * `sudo vim /etc/sysconfig/clock`
-   * Locate the ZONE entry. Change 'ZONE' to ZONE="America/Los_Angeles"
-   * DO NOT change the UTC=true entry to another value
-* Run `sudo ln -sf /usr/share/zoneinfo/America/Los_Angeles /etc/localtime` (this creates a link between your local time file and the time zone file)
-* Reboot ec2
-   * `sudo reboot`
-* Connect to your ec2 instance again by using the "ssh" path under example in the connect button
 * Run `sudo su` (this changes your user to root)
 *  `yum install git`
 *  `sudo yum -y install python34 python34-pip` (since ec2 doesn’t have python 3.6 run this package)
@@ -99,13 +88,26 @@ In your EC2 instance services click on your instance and select connect. Use the
                  *  pip3 install botocore
                  *  pip3 install pytz
                  *  pip3 install flask_sqlalchemy
+* Update the /etc/sysconfig/clock file with pacific time zone (Make sure you are a root user)
+   * `sudo vim /etc/sysconfig/clock`
+   * Locate the ZONE entry. Change 'ZONE' to ZONE="America/Los_Angeles"
+   * DO NOT change the UTC=true entry to another value
+* Run `sudo ln -sf /usr/share/zoneinfo/America/Los_Angeles /etc/localtime` (this creates a link between your local time file and the time zone file)
+* Reboot ec2
+   * `sudo reboot`
+* Wait a few seconds for reboot to complete
+* Connect to your ec2 instance again by using the "ssh" path under example in the connect button
+* Activate your virtual environment 
+   * source <pwd>/venv/python34/bin/activate
 
 11. #### Clone Databoss repository
 `$ git clone -b production https://github.com/CPSECapstone/Databoss.git`
 
-12. #### Run `python3 app.py`
+12. #### cd into Databoss directory 
 
-13. #### Go to URL
+13. #### Run `python3 app.py`
+
+14. #### Go to URL
 * In your EC2 instance under Description find Public DNS and copy it
 * In your browser go to `<publicDNS>:5000`
 
