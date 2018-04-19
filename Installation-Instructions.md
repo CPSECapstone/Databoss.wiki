@@ -34,13 +34,13 @@
 * Attach IAM Role that was just created
 5. #### Setup Security Group 
 > Find security group under your EC2 instance  
-    >> click on the Launch Wizard  
-    >> Set Inbound Rules:  
-        1. Click Edit > Add Rule  
-        2. Type: Custom TCP Rule  
-        3. Port Range: 5000  
-        4. Source: Anywhere  
-        5. Add another rule with type: HTTP and source: My IP address  
+* click on the Launch Wizard  
+  * Set Inbound Rules:  
+    1. Click Edit > Add Rule  
+    2. Type: Custom TCP Rule  
+    3. Port Range: 5000  
+    4. Source: Anywhere  
+    5. Add another rule with type: HTTP and source: My IP address  
 6. #### Create a S3 bucket to store capture and replay files
 7. #### Create a bucket policy
 > Visit this link and follow the steps below: http://awspolicygen.s3.amazonaws.com/policygen.html
