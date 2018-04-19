@@ -43,20 +43,23 @@ Find security group under your EC2 instance
 6. #### Create a S3 bucket to store capture and replay files
 7. #### Set up your RDS instance
 * Create RDS
+   * Recommended to use free tier 
    * DB engine version recommended: mysql 5.6.39
    * Availability zone - any of the US west 1 region ones (REQUIRED)
    * Select all the log exports
 * Create a new parameter group (cannot use default):
-   * General log parameter: should have value 1 and false
+   * General_log parameter: should have value 1
    * General log file parameter : should be false 
-   * Log output parameter:  should have TABLE format
-   * Slow_query_log parameter: should have value 1 (default is 0 or no logging)
+   * log_output parameter:  should have TABLE format
+   * slow_query_log parameter: should have value 1 (default is 0 or no logging)
    * Long_query_time: should have value 2, which will log queries that take longer than 2 seconds to run.
 * Save
 * Add parameter group just created to your RDS instance
-* Security groups for RDS instance:
-   * Inbound source - Anywhere
-   * Outbound source - Anywhere
+  * Modify DB Instance
+  * Change DB parameter group
+* Security groups for RDS instance (Security Group Rules):
+   * Inbound 'Source' - Anywhere
+   * Outbound 'Source' - Anywhere
 * Reboot
 8. #### Access Rights to KeyPair to SSH to EC2
 Try to connect to your EC2 and follow instructions!
