@@ -17,5 +17,5 @@ If you've already followed the installation instructions and simply want to get 
 8. Start application
     * `python3 app.py`
 9. Return to EC2 instance on AWS > Select your running EC2 instance > Description tab > copy Public DNS 
-10. In your browser's address bar paste <Copied Public DNS>:5000
+10. In your browser, navigate to `<Copied Public DNS>:5000`
  
