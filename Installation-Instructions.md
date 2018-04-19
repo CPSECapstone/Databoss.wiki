@@ -20,23 +20,26 @@
 * Your instances should launch 
 3. #### Create an IAM role
 * Go up to Services > IAM > Roles > Create Role
-   * Choose EC2 for the service that will use this role. 
-   * Attach 'AdministratorAccess' policy to IAM Role
-   * Click next. 
-   * Enter role name (e.g. mycrt-role)
+   * Select "AWS Service" and choose "EC2" for the service that will use this role. 
+   * Click "Next: Permissions"
+   * Check "AdministratorAccess" to add this policy to your IAM Role
+   * Click "Next: Review" 
+   * Enter a role name (e.g. mycrt-role) and role description
+   * Click "Create role"
 4. #### Select created EC2 instance  
-* Navigate back to EC2 page, click on your newly created instance under 'Running Instances'
-* Actions -> Instance Settings -> Attach IAM Role  
+* Navigate back to EC2 page (Services -> EC2) 
+* Click on your newly created instance under "Running Instances"
+* Actions -> Instance Settings -> Attach/Replace IAM Role  
 * Attach IAM Role that was just created
+* Click "Apply"
 5. #### Setup Security Group 
-Find security group under your EC2 instance  
-* click on the Launch Wizard > Set Inbound Rules 
-  * Click Edit > Add Rule  
-  * Type: Custom TCP Rule  
-  * Port Range: 5000  
-  * Source: Anywhere  
-  * Add another rule with type: HTTP and Source: My IP address  
-  * Add another rule with type: SSH and Source: Custom
+* Scroll horizontally to expose the "Security Groups" column under your EC2 instance
+* Click on the Launch Wizard. You will see your security group appear at the bottom of the page.
+  * Click the "Inbound" tab
+  * Click Edit > Add Rule
+  * Add rule with Type: Custom TCP Rule, Port Range: 5000, Source: Anywhere
+  * Add another rule with Type: HTTP, Port Range: 80, Source: My IP address  
+  * Add another rule with Type: SSH, Port Range: 22, Source: Custom
 6. #### Create a S3 bucket to store capture and replay files
 7. #### Set up your RDS instance
 * Create RDS
@@ -57,9 +60,10 @@ Find security group under your EC2 instance
 * Security groups for RDS instance (Security Group Rules):
    * Inbound 'Source' - Anywhere
    * Outbound 'Source' - Anywhere
-* Reboot
+* Reboot your RDS instance (Instance Actions -> Reboot)
 8. #### Access Rights to KeyPair to SSH to EC2
 Try to connect to your EC2 and follow instructions!
+Run this command in whatever directory your KeyPair is stored. 
 * `chmod 400 <keyPair.pem>`
 9. #### Connect to Instance
 In your EC2 instance services click on your instance and select connect. Use the "ssh" path under example in the same location as where your keyPair is located.
@@ -69,18 +73,18 @@ In your EC2 instance services click on your instance and select connect. Use the
 *  `yum install git`
 *  `sudo yum -y install python34 python34-pip` (since ec2 doesn’t have python 3.6 run this package)
     1. ###### Create Virtual Environment in EC2 Instance
-              * Run command 'pwd'
-              * mkdir venv (this is the folder in which your virtual environment will be stored)
-              * cd venv
-              * check pwd again
-              * virtualenv -p /usr/bin/python3.4 python34
-              * to know if its successful this should be the output:
+              * $ pwd
+              * $ mkdir venv (this is the folder in which your virtual environment will be stored)
+              * $ cd venv
+              * $ pwd (should be /home/ec2-user/venv) 
+              * $ virtualenv -p /usr/bin/python3.4 python34
+              * If successful, the output will be the following:
 		       ** ‘Running virtualenv with interpreter /usr/bin/python3.4
 		       **  Using base prefix '/usr'
 		       ** New python executable in python34/bin/python3.4
 		       ** Also creating executable in python34/bin/python
 		       ** Installing setuptools, pip...done.’
-              * source <pwd path>/python34/bin/activate <— this activates the virtual environment
+              * Activate the virtual environment: $ source <pwd path>/python34/bin/activate
               * Now pip3 install boto3
               * Now install all the packages we have installed for our app 
                  *  pip3 install flask
@@ -103,7 +107,7 @@ In your EC2 instance services click on your instance and select connect. Use the
 11. #### Clone Databoss repository
 `$ git clone -b production https://github.com/CPSECapstone/Databoss.git`
 
-12. #### cd into Databoss directory 
+12. #### $ cd Databoss 
 
 13. #### Run `python3 app.py`
 
