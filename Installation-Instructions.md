@@ -4,7 +4,7 @@
 1. #### Create EC2 Instance
 * Note: You can also create an EC2 instance with any settings you prefer and skip to step 2, the instructions below are for beta-testers* 
 * Click "Launch Instance". You will be redirected to the "Quick Start" tab
-* Click checkbox on side navigation to view "Free tier only" 
+* Check "Free tier only" on the navigation tab
 * Select the first one (Amazon Linux AMI) 
 * A free tier instance type should be automatically selected for you, click "Next"
 * Use all defaults and keep clicking next until you can launch the instance. Here you will be asked to attach an existing key pair or create a new key pair. 
