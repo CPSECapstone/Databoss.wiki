@@ -42,18 +42,7 @@
     4. Source: Anywhere  
     5. Add another rule with type: HTTP and source: My IP address  
 6. #### Create a S3 bucket to store capture and replay files
-7. #### Create a bucket policy
-> Visit this link and follow the steps below: http://awspolicygen.s3.amazonaws.com/policygen.html
->> 1. Type of Policy: S3 Bucket Policy  
->> 2. Principal: * 
->> 3. Actions: GetObject  
->> 4. Amazon Resource Name (ARN): ARN_EXAMPLE/* (Under S3 > Highlight bucket > Popup should have 'Copy Bucket ARN' option) 
->> 5. Click Generate Policy 
->> 6. Copy generated policy to clipboard 
-8. #### Add a policy to your S3 bucket
-> Select Bucket -> Permissions -> Bucket Policy  
-> Copy the generated policy into the statements and save
-9. Set up your RDS instance
+7. Set up your RDS instance
 * Create RDS
    * DB engine version recommended: mysql 5.6.39
    * Availability zone - any of the US west 1 region ones (REQUIRED)
@@ -70,12 +59,12 @@
    * Inbound source - Anywhere
    * Outbound source - Anywhere
 * Reboot
-10. #### Access Rights to KeyPair to SSH to EC2
+8. #### Access Rights to KeyPair to SSH to EC2
 * Try to connect to your EC2 and follow instructions!
 > chmod 400 <keyPair.pem>
-11. #### Connect to Instance
+9. #### Connect to Instance
 > In your EC2 instance services click on your instance and select connect. Use the "ssh" path under example in the same location as where your keyPair is located.
-12. #### Setup EC2 Instance to run our application
+10. #### Setup EC2 Instance to run our application
 * Update the /etc/sysconfig/clock file with pacific time zone
    * sudo vim /etc/sysconfig/clock
    * Locate the ZONE entry. Change 'ZONE' to ZONE="America/Los_Angeles"
@@ -108,10 +97,10 @@
                  *  pip3 install pytz
                  *  pip3 install flask_sqlalchemy
 
-13. #### Clone Databoss repository
+11. #### Clone Databoss repository
 > $ git clone -b production https://github.com/CPSECapstone/Databoss.git
-14. #### Run python3 app.py
-15. #### URL: publicDNS:5000
+12. #### Run python3 app.py
+13. #### URL: publicDNS:5000
 
 ## Continuous Integration: Travis CI 
 To view more information about the build status of the Databoss application, visit: 
