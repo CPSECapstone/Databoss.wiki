@@ -33,16 +33,15 @@
 * Actions -> Instance Settings -> Attach IAM Role  
 * Attach IAM Role that was just created
 5. #### Setup Security Group 
-> Find security group under your EC2 instance  
-* click on the Launch Wizard  
-  * Set Inbound Rules:  
-    1. Click Edit > Add Rule  
-    2. Type: Custom TCP Rule  
-    3. Port Range: 5000  
-    4. Source: Anywhere  
-    5. Add another rule with type: HTTP and source: My IP address  
+Find security group under your EC2 instance  
+* click on the Launch Wizard > Set Inbound Rules 
+  * Click Edit > Add Rule  
+  * Type: Custom TCP Rule  
+  * Port Range: 5000  
+  * Source: Anywhere  
+  * Add another rule with type: HTTP and source: My IP address  
 6. #### Create a S3 bucket to store capture and replay files
-7. Set up your RDS instance
+7. #### Set up your RDS instance
 * Create RDS
    * DB engine version recommended: mysql 5.6.39
    * Availability zone - any of the US west 1 region ones (REQUIRED)
@@ -60,22 +59,23 @@
    * Outbound source - Anywhere
 * Reboot
 8. #### Access Rights to KeyPair to SSH to EC2
-* Try to connect to your EC2 and follow instructions!
-> chmod 400 <keyPair.pem>
+Try to connect to your EC2 and follow instructions!
+* `chmod 400 <keyPair.pem>`
 9. #### Connect to Instance
-> In your EC2 instance services click on your instance and select connect. Use the "ssh" path under example in the same location as where your keyPair is located.
+In your EC2 instance services click on your instance and select connect. Use the "ssh" path under example in the same location as where your keyPair is located.
+
 10. #### Setup EC2 Instance to run our application
 * Update the /etc/sysconfig/clock file with pacific time zone
-   * sudo vim /etc/sysconfig/clock
+   * `sudo vim /etc/sysconfig/clock`
    * Locate the ZONE entry. Change 'ZONE' to ZONE="America/Los_Angeles"
    * DO NOT change the UTC=true entry to another value
-* Run sudo ln -sf /usr/share/zoneinfo/America/Los_Angeles /etc/localtime (this creates a link between your local time file and the time zone file)
+* Run `sudo ln -sf /usr/share/zoneinfo/America/Los_Angeles /etc/localtime` (this creates a link between your local time file and the time zone file)
 * Reboot ec2
-   * sudo reboot
+   * `sudo reboot`
 * Connect to your ec2 instance again by using the "ssh" path under example in the connect button
-* Run 'sudo su' (this changes your user to root)
-*  yum install git
-*  sudo yum -y install python34 python34-pip (since ec2 doesn’t have python 3.6 run this package)
+* Run `sudo su` (this changes your user to root)
+*  `yum install git`
+*  `sudo yum -y install python34 python34-pip` (since ec2 doesn’t have python 3.6 run this package)
     1. ###### Create Virtual Environment in EC2 Instance
               * Run command 'pwd'
               * mkdir venv (this is the folder in which your virtual environment will be stored)
@@ -98,9 +98,13 @@
                  *  pip3 install flask_sqlalchemy
 
 11. #### Clone Databoss repository
-> $ git clone -b production https://github.com/CPSECapstone/Databoss.git
-12. #### Run python3 app.py
-13. #### URL: publicDNS:5000
+`$ git clone -b production https://github.com/CPSECapstone/Databoss.git`
+
+12. #### Run `python3 app.py`
+
+13. #### Go to URL
+* In your EC2 instance under Description find Public DNS and copy it
+* In your browser go to `<publicDNS>:5000`
 
 ## Continuous Integration: Travis CI 
 To view more information about the build status of the Databoss application, visit: 
