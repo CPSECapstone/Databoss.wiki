@@ -1,8 +1,7 @@
-# User Guide 
 
 First, make sure you have your RDS and EC2 instances set up and running. The Databoss repository should be installed on your EC2 instance. Instructions can be found [here](https://github.com/CPSECapstone/Databoss/wiki/Installation-Instructions).
 
-### Start Up Instructions
+## Start Up Instructions
 If you've already followed the installation instructions and simply want to get the application back up and running here's how to do it: 
 1. Navigate to EC2 on AWS
 2. Go to Running Instances > Select your running instance > Click connect
