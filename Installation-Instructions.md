@@ -35,7 +35,7 @@
 5. #### Setup Security Group 
 > Find security group under your EC2 instance  
     >> click on the Launch Wizard  
-    >> Set Inbound Rules: 
+    >> Set Inbound Rules:  
         1. Click Edit > Add Rule  
         2. Type: Custom TCP Rule  
         3. Port Range: 5000  
