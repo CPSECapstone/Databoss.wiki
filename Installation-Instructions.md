@@ -6,8 +6,9 @@
 * Click "Launch Instance". You will be redirected to the "Quick Start" tab
 * Check "Free tier only" on the navigation tab
 * Select _Amazon Linux AMI 2017.09.1 (HVM), SSD Volume Type_. A free tier instance type will be automatically selected for you. 
-* Click "Next: Configure Instance Details"
-* Use all defaults and keep clicking next until you can launch the instance. Here you will be asked to attach an existing key pair or create a new key pair. 
+* Click "Next" until you reach the "Review" step. 
+* Click "Review and Launch". Here you will be asked to attach an existing key pair or create a new key pair. 
+
 2. #### Create a key pair
 * Click Launch instances 
 * Your instances should launch 
